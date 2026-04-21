@@ -1,0 +1,21 @@
+# NGINX Ingress Controller Setup
+#
+# The NGINX Ingress Controller must be installed in the cluster before the Ingress resource
+# can function. Apply the official NGINX Ingress Controller manifest using the command below:
+#
+# kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.10.1/deploy/static/provider/cloud/deploy.yaml
+#
+# This command will:
+# 1. Create the ingress-nginx namespace
+# 2. Deploy NGINX Ingress Controller pods
+# 3. Create service account and RBAC rules
+# 4. Configure ConfigMaps and other required resources
+#
+# For Azure-specific deployment, you can also use:
+# az aks enable-addons --resource-group <rg> --name <aks-name> --addons http_application_routing
+#
+# After applying, verify the controller is running:
+# kubectl get pods -n ingress-nginx
+#
+# The LoadBalancer service will get an external IP from Azure:
+# kubectl get svc -n ingress-nginx
