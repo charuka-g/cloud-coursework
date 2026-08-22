@@ -1,6 +1,4 @@
-# TechSalary LK — Cloud Computing Coursework
-**7BUIS027C.2 Cloud Computing Applications 2026**  
-University of Westminster
+# TechSalary LK
 
 A community-driven tech salary transparency platform for Sri Lanka, implemented as microservices on Azure Kubernetes Service.
 
